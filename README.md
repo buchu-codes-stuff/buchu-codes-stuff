@@ -13,6 +13,6 @@ I'm 12 and I live in Ethiopia. I'm in 6th grade and I build websites. I also lik
 
 - **Frontend (what you see on the screen):** HTML, CSS, JavaScript
 - **Backend (the stuff that works behind the screen):** Python 🐍
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub, Zed
 
 *"I code every day and I turn my ideas into real websites."*
